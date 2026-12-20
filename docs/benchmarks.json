@@ -1,24 +1,24 @@
 {
   "num_queries": 100,
-  "corpus_size": 1000,
+  "corpus_size": 3000,
   "models": [
     {
       "name": "TF-IDF (Baseline)",
-      "recall@10": 1.0,
-      "ndcg@5": 0.9318,
-      "mrr": 0.9179
+      "recall@10": 0.99,
+      "ndcg@5": 0.9509,
+      "mrr": 0.9375
     },
     {
       "name": "Dense (MiniLM + FAISS)",
-      "recall@10": 0.99,
-      "ndcg@5": 0.901,
-      "mrr": 0.8859
+      "recall@10": 1.0,
+      "ndcg@5": 0.9455,
+      "mrr": 0.931
     },
     {
       "name": "Hybrid (BM25 + FAISS RRF)",
       "recall@10": 1.0,
-      "ndcg@5": 0.9487,
-      "mrr": 0.9308
+      "ndcg@5": 0.9795,
+      "mrr": 0.9725
     }
   ]
 }
