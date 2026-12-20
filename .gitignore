@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+
+# Large Data, DBs & ML Artifacts (regenerated via scripts)
+data/raw/
+data/resumes/
+*.db
+*.sqlite3
+*.faiss
+models/
+
+# Frontend (when added)
+frontend/node_modules/
+frontend/dist/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

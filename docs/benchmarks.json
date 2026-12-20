@@ -1,0 +1,24 @@
+{
+  "num_queries": 100,
+  "corpus_size": 1000,
+  "models": [
+    {
+      "name": "TF-IDF (Baseline)",
+      "recall@10": 1.0,
+      "ndcg@5": 0.9318,
+      "mrr": 0.9179
+    },
+    {
+      "name": "Dense (MiniLM + FAISS)",
+      "recall@10": 0.99,
+      "ndcg@5": 0.901,
+      "mrr": 0.8859
+    },
+    {
+      "name": "Hybrid (BM25 + FAISS RRF)",
+      "recall@10": 1.0,
+      "ndcg@5": 0.9487,
+      "mrr": 0.9308
+    }
+  ]
+}
